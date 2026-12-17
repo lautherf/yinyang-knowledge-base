@@ -323,6 +323,16 @@
       "width": 300,
       "height": 150,
       "color": "5"
+    },
+    {
+      "id": "a12",
+      "type": "file",
+      "file": "05-专题/模拟与自我.md",
+      "x": 2040,
+      "y": 960,
+      "width": 300,
+      "height": 150,
+      "color": "4"
     }
   ],
   "edges": [
@@ -559,6 +569,13 @@
       "fromNode": "a10",
       "fromSide": "right",
       "toNode": "a11",
+      "toSide": "left"
+    },
+    {
+      "id": "e21g",
+      "fromNode": "a11",
+      "fromSide": "right",
+      "toNode": "a12",
       "toSide": "left"
     }
   ]
