@@ -383,6 +383,16 @@
       "width": 300,
       "height": 150,
       "color": "1"
+    },
+    {
+      "id": "a18",
+      "type": "file",
+      "file": "05-专题/圆桌二十轮.md",
+      "x": 1360,
+      "y": 1360,
+      "width": 300,
+      "height": 150,
+      "color": "3"
     }
   ],
   "edges": [
@@ -661,6 +671,13 @@
       "fromNode": "a16",
       "fromSide": "right",
       "toNode": "a17",
+      "toSide": "left"
+    },
+    {
+      "id": "e21m",
+      "fromNode": "a17",
+      "fromSide": "right",
+      "toNode": "a18",
       "toSide": "left"
     }
   ]
