@@ -29,7 +29,8 @@
 		{"id":"a3","type":"file","file":"04-应用/阴阳与二进制.md","x":680,"y":760,"width":300,"height":150},
 		{"id":"a4","type":"file","file":"05-专题/阴阳失调.md","x":1020,"y":760,"width":300,"height":150},
 		{"id":"a5","type":"file","file":"05-专题/阴阳格言.md","x":1360,"y":760,"width":300,"height":150},
-		{"id":"a6","type":"file","file":"05-专题/阴阳图解.md","x":1700,"y":760,"width":300,"height":150}
+		{"id":"a6","type":"file","file":"05-专题/阴阳图解.md","x":1700,"y":760,"width":300,"height":150},
+		{"id":"a7","type":"file","file":"05-专题/五行与辩证法.md","x":2040,"y":760,"width":300,"height":150,"color":"6"}
 	],
 	"edges":[
 		{"id":"e0a","fromNode":"map","fromSide":"bottom","toNode":"g1","toSide":"top","label":"概念"},
@@ -60,6 +61,7 @@
 		{"id":"e19","fromNode":"a3","fromSide":"right","toNode":"a4","toSide":"left"},
 		{"id":"e20","fromNode":"a4","fromSide":"right","toNode":"a5","toSide":"left"},
 		{"id":"e21","fromNode":"a5","fromSide":"right","toNode":"a6","toSide":"left"},
+		{"id":"e21b","fromNode":"a6","fromSide":"right","toNode":"a7","toSide":"left"},
 		{"id":"e22","fromNode":"a6","fromSide":"top","toNode":"n5","toSide":"bottom"}
 	]
 }
