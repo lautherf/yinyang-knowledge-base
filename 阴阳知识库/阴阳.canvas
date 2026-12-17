@@ -32,7 +32,8 @@
 		{"id":"a6","type":"file","file":"05-专题/阴阳图解.md","x":0,"y":960,"width":300,"height":150},
 		{"id":"a7","type":"file","file":"05-专题/五行与辩证法.md","x":340,"y":960,"width":300,"height":150,"color":"6"},
 		{"id":"a8","type":"file","file":"05-专题/语言向量与道.md","x":680,"y":960,"width":300,"height":150,"color":"6"},
-		{"id":"a9","type":"file","file":"05-专题/名与阴阳五行.md","x":1020,"y":960,"width":300,"height":150,"color":"6"}
+		{"id":"a9","type":"file","file":"05-专题/名与阴阳五行.md","x":1020,"y":960,"width":300,"height":150,"color":"6"},
+		{"id":"a10","type":"file","file":"05-专题/形式化边界.md","x":1360,"y":960,"width":300,"height":150,"color":"3"}
 	],
 	"edges":[
 		{"id":"e0a","fromNode":"map","fromSide":"bottom","toNode":"g1","toSide":"top","label":"概念"},
