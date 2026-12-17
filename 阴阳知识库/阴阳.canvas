@@ -393,6 +393,16 @@
       "width": 300,
       "height": 150,
       "color": "3"
+    },
+    {
+      "id": "a19",
+      "type": "file",
+      "file": "05-专题/主体性的形式化.md",
+      "x": 1700,
+      "y": 1360,
+      "width": 300,
+      "height": 150,
+      "color": "4"
     }
   ],
   "edges": [
@@ -678,6 +688,13 @@
       "fromNode": "a17",
       "fromSide": "right",
       "toNode": "a18",
+      "toSide": "left"
+    },
+    {
+      "id": "e21n",
+      "fromNode": "a18",
+      "fromSide": "right",
+      "toNode": "a19",
       "toSide": "left"
     }
   ]
