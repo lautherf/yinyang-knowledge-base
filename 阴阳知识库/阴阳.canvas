@@ -343,6 +343,16 @@
       "width": 300,
       "height": 150,
       "color": "2"
+    },
+    {
+      "id": "a14",
+      "type": "file",
+      "file": "05-专题/主体阈值.md",
+      "x": 2720,
+      "y": 960,
+      "width": 300,
+      "height": 150,
+      "color": "1"
     }
   ],
   "edges": [
@@ -593,6 +603,13 @@
       "fromNode": "a12",
       "fromSide": "right",
       "toNode": "a13",
+      "toSide": "left"
+    },
+    {
+      "id": "e21i",
+      "fromNode": "a13",
+      "fromSide": "right",
+      "toNode": "a14",
       "toSide": "left"
     }
   ]
