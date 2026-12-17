@@ -353,6 +353,16 @@
       "width": 300,
       "height": 150,
       "color": "1"
+    },
+    {
+      "id": "a15",
+      "type": "file",
+      "file": "05-专题/圆桌第一场.md",
+      "x": 3060,
+      "y": 960,
+      "width": 300,
+      "height": 150,
+      "color": "6"
     }
   ],
   "edges": [
@@ -610,6 +620,13 @@
       "fromNode": "a13",
       "fromSide": "right",
       "toNode": "a14",
+      "toSide": "left"
+    },
+    {
+      "id": "e21j",
+      "fromNode": "a14",
+      "fromSide": "right",
+      "toNode": "a15",
       "toSide": "left"
     }
   ]
