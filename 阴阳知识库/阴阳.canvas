@@ -1,0 +1,304 @@
+{
+	"nodes": [
+		{
+			"id": "map",
+			"type": "file",
+			"file": "00-阴阳总览.md",
+			"x": 0,
+			"y": -580,
+			"width": 460,
+			"height": 180,
+			"color": "1"
+		},
+		{
+			"id": "g1",
+			"type": "group",
+			"label": "① 概念层：符号是怎么叠出来的",
+			"x": -40,
+			"y": -320,
+			"width": 2060,
+			"height": 280
+		},
+		{
+			"id": "n1",
+			"type": "file",
+			"file": "01-概念/阴阳.md",
+			"x": 0,
+			"y": -260,
+			"width": 300,
+			"height": 150
+		},
+		{
+			"id": "n2",
+			"type": "file",
+			"file": "01-概念/太极.md",
+			"x": 340,
+			"y": -260,
+			"width": 300,
+			"height": 150
+		},
+		{
+			"id": "n3",
+			"type": "file",
+			"file": "01-概念/爻.md",
+			"x": 680,
+			"y": -260,
+			"width": 300,
+			"height": 150
+		},
+		{
+			"id": "n4",
+			"type": "file",
+			"file": "01-概念/四象.md",
+			"x": 1020,
+			"y": -260,
+			"width": 300,
+			"height": 150
+		},
+		{
+			"id": "n5",
+			"type": "file",
+			"file": "01-概念/八卦.md",
+			"x": 1360,
+			"y": -260,
+			"width": 300,
+			"height": 150
+		},
+		{
+			"id": "n6",
+			"type": "file",
+			"file": "01-概念/阴阳与五行.md",
+			"x": 1700,
+			"y": -260,
+			"width": 300,
+			"height": 150
+		},
+		{
+			"id": "g2",
+			"type": "group",
+			"label": "② 关系层：五条动力学法则",
+			"x": -40,
+			"y": 20,
+			"width": 2060,
+			"height": 280
+		},
+		{
+			"id": "r1",
+			"type": "file",
+			"file": "02-关系/阴阳对立.md",
+			"x": 0,
+			"y": 80,
+			"width": 300,
+			"height": 150
+		},
+		{
+			"id": "r2",
+			"type": "file",
+			"file": "02-关系/阴阳互根.md",
+			"x": 340,
+			"y": 80,
+			"width": 300,
+			"height": 150
+		},
+		{
+			"id": "r3",
+			"type": "file",
+			"file": "02-关系/阴阳消长.md",
+			"x": 680,
+			"y": 80,
+			"width": 300,
+			"height": 150
+		},
+		{
+			"id": "r4",
+			"type": "file",
+			"file": "02-关系/阴阳转化.md",
+			"x": 1020,
+			"y": 80,
+			"width": 300,
+			"height": 150
+		},
+		{
+			"id": "r5",
+			"type": "file",
+			"file": "02-关系/阴阳交感.md",
+			"x": 1360,
+			"y": 80,
+			"width": 300,
+			"height": 150
+		},
+		{
+			"id": "r6",
+			"type": "file",
+			"file": "02-关系/阴阳平衡.md",
+			"x": 1700,
+			"y": 80,
+			"width": 300,
+			"height": 150
+		},
+		{
+			"id": "g3",
+			"type": "group",
+			"label": "③ 经典层：话是从哪儿来的",
+			"x": -40,
+			"y": 360,
+			"width": 2060,
+			"height": 280
+		},
+		{
+			"id": "c1",
+			"type": "file",
+			"file": "03-经典/周易与阴阳.md",
+			"x": 0,
+			"y": 420,
+			"width": 300,
+			"height": 150
+		},
+		{
+			"id": "c2",
+			"type": "file",
+			"file": "03-经典/道德经与阴阳.md",
+			"x": 340,
+			"y": 420,
+			"width": 300,
+			"height": 150
+		},
+		{
+			"id": "c3",
+			"type": "file",
+			"file": "03-经典/黄帝内经与阴阳.md",
+			"x": 680,
+			"y": 420,
+			"width": 300,
+			"height": 150
+		},
+		{
+			"id": "c4",
+			"type": "file",
+			"file": "03-经典/太极图说.md",
+			"x": 1020,
+			"y": 420,
+			"width": 300,
+			"height": 150
+		},
+		{
+			"id": "g4",
+			"type": "group",
+			"label": "④ 应用与专题：能拿去干什么",
+			"x": -40,
+			"y": 700,
+			"width": 2060,
+			"height": 280
+		},
+		{
+			"id": "a1",
+			"type": "file",
+			"file": "04-应用/中医阴阳学说.md",
+			"x": 0,
+			"y": 760,
+			"width": 300,
+			"height": 150
+		},
+		{
+			"id": "a2",
+			"type": "file",
+			"file": "04-应用/昼夜四季与阴阳.md",
+			"x": 340,
+			"y": 760,
+			"width": 300,
+			"height": 150
+		},
+		{
+			"id": "a3",
+			"type": "file",
+			"file": "04-应用/阴阳与二进制.md",
+			"x": 680,
+			"y": 760,
+			"width": 300,
+			"height": 150
+		},
+		{
+			"id": "a4",
+			"type": "file",
+			"file": "05-专题/阴阳失调.md",
+			"x": 1020,
+			"y": 760,
+			"width": 300,
+			"height": 150
+		},
+		{
+			"id": "a5",
+			"type": "file",
+			"file": "05-专题/阴阳格言.md",
+			"x": 1360,
+			"y": 760,
+			"width": 300,
+			"height": 150
+		},
+		{
+			"id": "a6",
+			"type": "file",
+			"file": "05-专题/阴阳图解.md",
+			"x": 1700,
+			"y": 760,
+			"width": 300,
+			"height": 150
+		}
+	],
+	"edges": [
+		{
+			"id": "e0a",
+			"fromNode": "map",
+			"fromSide": "bottom",
+			"toNode": "g1",
+			"toSide": "top",
+			"label": "概念"
+		},
+		{
+			"id": "e0b",
+			"fromNode": "map",
+			"fromSide": "bottom",
+			"toNode": "g2",
+			"toSide": "top",
+			"label": "关系"
+		},
+		{
+			"id": "e0c",
+			"fromNode": "map",
+			"fromSide": "bottom",
+			"toNode": "g3",
+			"toSide": "top",
+			"label": "经典"
+		},
+		{
+			"id": "e0d",
+			"fromNode": "map",
+			"fromSide": "bottom",
+			"toNode": "g4",
+			"toSide": "top",
+			"label": "应用"
+		},
+		{ "id": "e1", "fromNode": "n1", "fromSide": "right", "toNode": "n2", "toSide": "left" },
+		{ "id": "e2", "fromNode": "n2", "fromSide": "right", "toNode": "n3", "toSide": "left" },
+		{ "id": "e3", "fromNode": "n3", "fromSide": "right", "toNode": "n4", "toSide": "left" },
+		{ "id": "e4", "fromNode": "n4", "fromSide": "right", "toNode": "n5", "toSide": "left" },
+		{ "id": "e5", "fromNode": "n5", "fromSide": "right", "toNode": "n6", "toSide": "left" },
+		{ "id": "e6", "fromNode": "n1", "fromSide": "bottom", "toNode": "r1", "toSide": "top" },
+		{ "id": "e7", "fromNode": "r1", "fromSide": "right", "toNode": "r2", "toSide": "left" },
+		{ "id": "e8", "fromNode": "r2", "fromSide": "right", "toNode": "r3", "toSide": "left" },
+		{ "id": "e9", "fromNode": "r3", "fromSide": "right", "toNode": "r4", "toSide": "left" },
+		{ "id": "e10", "fromNode": "r4", "fromSide": "right", "toNode": "r5", "toSide": "left" },
+		{ "id": "e11", "fromNode": "r5", "fromSide": "right", "toNode": "r6", "toSide": "left" },
+		{ "id": "e12", "fromNode": "r1", "fromSide": "bottom", "toNode": "c1", "toSide": "top" },
+		{ "id": "e13", "fromNode": "c1", "fromSide": "right", "toNode": "c2", "toSide": "left" },
+		{ "id": "e14", "fromNode": "c2", "fromSide": "right", "toNode": "c3", "toSide": "left" },
+		{ "id": "e15", "fromNode": "c3", "fromSide": "right", "toNode": "c4", "toSide": "left" },
+		{ "id": "e16", "fromNode": "c3", "fromSide": "bottom", "toNode": "a1", "toSide": "top" },
+		{ "id": "e17", "fromNode": "a1", "fromSide": "right", "toNode": "a2", "toSide": "left" },
+		{ "id": "e18", "fromNode": "a2", "fromSide": "right", "toNode": "a3", "toSide": "left" },
+		{ "id": "e19", "fromNode": "a3", "fromSide": "right", "toNode": "a4", "toSide": "left" },
+		{ "id": "e20", "fromNode": "a4", "fromSide": "right", "toNode": "a5", "toSide": "left" },
+		{ "id": "e21", "fromNode": "a5", "fromSide": "right", "toNode": "a6", "toSide": "left" },
+		{ "id": "e22", "fromNode": "a6", "fromSide": "top", "toNode": "n5", "toSide": "bottom" }
+	]
+}
