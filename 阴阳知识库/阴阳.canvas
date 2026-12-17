@@ -403,6 +403,16 @@
       "width": 300,
       "height": 150,
       "color": "4"
+    },
+    {
+      "id": "a20",
+      "type": "file",
+      "file": "05-专题/圆桌Lean与哲学.md",
+      "x": 2040,
+      "y": 1360,
+      "width": 300,
+      "height": 150,
+      "color": "2"
     }
   ],
   "edges": [
@@ -695,6 +705,13 @@
       "fromNode": "a18",
       "fromSide": "right",
       "toNode": "a19",
+      "toSide": "left"
+    },
+    {
+      "id": "e21o",
+      "fromNode": "a19",
+      "fromSide": "right",
+      "toNode": "a20",
       "toSide": "left"
     }
   ]
