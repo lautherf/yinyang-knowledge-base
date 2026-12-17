@@ -16,7 +16,7 @@
 			"label": "① 概念层：符号是怎么叠出来的",
 			"x": -40,
 			"y": -320,
-			"width": 2060,
+			"width": 2400,
 			"height": 280
 		},
 		{
@@ -74,12 +74,22 @@
 			"height": 150
 		},
 		{
+			"id": "n7",
+			"type": "file",
+			"file": "01-概念/五行.md",
+			"x": 2040,
+			"y": -260,
+			"width": 300,
+			"height": 150,
+			"color": "4"
+		},
+		{
 			"id": "g2",
 			"type": "group",
 			"label": "② 关系层：五条动力学法则",
 			"x": -40,
 			"y": 20,
-			"width": 2060,
+			"width": 2400,
 			"height": 280
 		},
 		{
@@ -137,12 +147,22 @@
 			"height": 150
 		},
 		{
+			"id": "r7",
+			"type": "file",
+			"file": "02-关系/五行生克.md",
+			"x": 2040,
+			"y": 80,
+			"width": 300,
+			"height": 150,
+			"color": "4"
+		},
+		{
 			"id": "g3",
 			"type": "group",
 			"label": "③ 经典层：话是从哪儿来的",
 			"x": -40,
 			"y": 360,
-			"width": 2060,
+			"width": 2400,
 			"height": 280
 		},
 		{
@@ -187,7 +207,7 @@
 			"label": "④ 应用与专题：能拿去干什么",
 			"x": -40,
 			"y": 700,
-			"width": 2060,
+			"width": 2400,
 			"height": 280
 		},
 		{
@@ -283,12 +303,14 @@
 		{ "id": "e3", "fromNode": "n3", "fromSide": "right", "toNode": "n4", "toSide": "left" },
 		{ "id": "e4", "fromNode": "n4", "fromSide": "right", "toNode": "n5", "toSide": "left" },
 		{ "id": "e5", "fromNode": "n5", "fromSide": "right", "toNode": "n6", "toSide": "left" },
+		{ "id": "e5b", "fromNode": "n6", "fromSide": "right", "toNode": "n7", "toSide": "left" },
 		{ "id": "e6", "fromNode": "n1", "fromSide": "bottom", "toNode": "r1", "toSide": "top" },
 		{ "id": "e7", "fromNode": "r1", "fromSide": "right", "toNode": "r2", "toSide": "left" },
 		{ "id": "e8", "fromNode": "r2", "fromSide": "right", "toNode": "r3", "toSide": "left" },
 		{ "id": "e9", "fromNode": "r3", "fromSide": "right", "toNode": "r4", "toSide": "left" },
 		{ "id": "e10", "fromNode": "r4", "fromSide": "right", "toNode": "r5", "toSide": "left" },
 		{ "id": "e11", "fromNode": "r5", "fromSide": "right", "toNode": "r6", "toSide": "left" },
+		{ "id": "e11b", "fromNode": "r6", "fromSide": "right", "toNode": "r7", "toSide": "left" },
 		{ "id": "e12", "fromNode": "r1", "fromSide": "bottom", "toNode": "c1", "toSide": "top" },
 		{ "id": "e13", "fromNode": "c1", "fromSide": "right", "toNode": "c2", "toSide": "left" },
 		{ "id": "e14", "fromNode": "c2", "fromSide": "right", "toNode": "c3", "toSide": "left" },
