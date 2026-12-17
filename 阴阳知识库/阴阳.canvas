@@ -373,6 +373,16 @@
       "width": 300,
       "height": 150,
       "color": "5"
+    },
+    {
+      "id": "a17",
+      "type": "file",
+      "file": "05-专题/圆桌十轮.md",
+      "x": 1020,
+      "y": 1360,
+      "width": 300,
+      "height": 150,
+      "color": "1"
     }
   ],
   "edges": [
@@ -645,6 +655,13 @@
       "fromSide": "bottom",
       "toNode": "a16",
       "toSide": "top"
+    },
+    {
+      "id": "e21l",
+      "fromNode": "a16",
+      "fromSide": "right",
+      "toNode": "a17",
+      "toSide": "left"
     }
   ]
 }
