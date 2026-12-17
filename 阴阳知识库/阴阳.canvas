@@ -333,6 +333,16 @@
       "width": 300,
       "height": 150,
       "color": "4"
+    },
+    {
+      "id": "a13",
+      "type": "file",
+      "file": "05-专题/多人格分工.md",
+      "x": 2380,
+      "y": 960,
+      "width": 300,
+      "height": 150,
+      "color": "2"
     }
   ],
   "edges": [
@@ -576,6 +586,13 @@
       "fromNode": "a11",
       "fromSide": "right",
       "toNode": "a12",
+      "toSide": "left"
+    },
+    {
+      "id": "e21h",
+      "fromNode": "a12",
+      "fromSide": "right",
+      "toNode": "a13",
       "toSide": "left"
     }
   ]
