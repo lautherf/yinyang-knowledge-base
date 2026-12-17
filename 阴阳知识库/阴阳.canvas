@@ -313,6 +313,16 @@
       "width": 300,
       "height": 150,
       "color": "3"
+    },
+    {
+      "id": "a11",
+      "type": "file",
+      "file": "05-专题/实践与反思.md",
+      "x": 1700,
+      "y": 960,
+      "width": 300,
+      "height": 150,
+      "color": "5"
     }
   ],
   "edges": [
@@ -542,6 +552,13 @@
       "fromNode": "a9",
       "fromSide": "right",
       "toNode": "a10",
+      "toSide": "left"
+    },
+    {
+      "id": "e21f",
+      "fromNode": "a10",
+      "fromSide": "right",
+      "toNode": "a11",
       "toSide": "left"
     }
   ]
